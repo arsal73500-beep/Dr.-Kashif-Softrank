@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearing Health Guide</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top App Header -->
+  <header class="app-header">
+    <div class="brand-wrapper">
+      <img src="icons/icon48.png" alt="Hearing Health Guide Icon" class="brand-icon">
+      <div>
+        <h1 class="brand-title">Hearing Health Guide</h1>
+        <div class="brand-subtitle">Educational Ear &amp; Auditory Care Reference</div>
+      </div>
+    </div>
+    <span class="header-badge">Offline Ref</span>
+  </header>
+
+  <!-- Persistent Urgent Warning Banner -->
+  <aside class="urgent-banner" role="alert" aria-label="Urgent Hearing Warning">
+    <div class="urgent-banner-content">
+      <span class="urgent-banner-icon" aria-hidden="true">!</span>
+      <span><strong>Sudden Hearing Loss?</strong> Requires urgent same-day medical assessment.</span>
+    </div>
+    <button class="urgent-banner-btn" id="urgent-banner-btn" type="button">Action Guide</button>
+  </aside>
+
+  <!-- Navigation Tabs -->
+  <nav class="nav-tabs" role="tablist" aria-label="Main Navigation">
+    <button class="tab-btn active" data-tab="anatomy-tab" role="tab" aria-selected="true" id="tab-anatomy">Anatomy</button>
+    <button class="tab-btn" data-tab="concerns-tab" role="tab" aria-selected="false" id="tab-concerns">Concerns &amp; Symptoms</button>
+    <button class="tab-btn" data-tab="protection-tab" role="tab" aria-selected="false" id="tab-protection">Protection</button>
+    <button class="tab-btn" data-tab="urgent-tab" role="tab" aria-selected="false" id="tab-urgent">When to Seek Help</button>
+    <button class="tab-btn" data-tab="faq-tab" role="tab" aria-selected="false" id="tab-faq">Quick Q&amp;A</button>
+    <button class="tab-btn" data-tab="references-tab" role="tab" aria-selected="false" id="tab-references">References</button>
+  </nav>
+
+  <!-- Main Scrollable Content Viewport -->
+  <main class="main-viewport">
+
+    <!-- 1. ANATOMY TAB -->
+    <section id="anatomy-tab" class="tab-panel active" role="tabpanel" aria-labelledby="tab-anatomy">
+      <div class="anatomy-svg-container">
+        <!-- Original Vector Ear Anatomy Diagram -->
+        <svg class="anatomy-svg" viewBox="0 0 400 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of Outer, Middle, and Inner Ear Anatomy">
+          <title>Ear Anatomy Diagram</title>
+          
+          <!-- Outer Ear Region (Teal highlight) -->
+          <g class="anatomy-interactive-part" data-target="outer" style="cursor: pointer;">
+            <!-- Pinna / Auricle -->
+            <path d="M 40 180 C 25 150 20 80 50 35 C 80 0 110 20 105 60 C 100 95 85 105 75 125 C 65 145 60 185 40 180 Z" fill="#E6F6F5" stroke="#20A39E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M 60 65 C 75 70 80 90 75 110 C 70 125 58 135 55 145" fill="none" stroke="#20A39E" stroke-width="2" stroke-linecap="round"/>
+            <!-- Ear Canal (External Auditory Meatus) -->
+            <path d="M 75 125 L 170 120 C 172 135 172 140 170 148 L 72 145 Z" fill="#D8EFF2" stroke="#20A39E" stroke-width="2"/>
+            <text x="50" y="215" fill="#17827e" font-size="12" font-weight="700">1. Outer Ear</text>
+            <text x="50" y="230" fill="#596B7B" font-size="10">Pinna &amp; Canal</text>
+          </g>
+
+          <!-- Middle Ear Region (Primary Navy highlight) -->
+          <g class="anatomy-interactive-part" data-target="middle" style="cursor: pointer;">
+            <!-- Tympanic Membrane (Eardrum) -->
+            <line x1="170" y1="115" x2="175" y2="153" stroke="#24476B" stroke-width="4" stroke-linecap="round"/>
+            <!-- Ossicles: Malleus (Hammer), Incus (Anvil), Stapes (Stirrup) -->
+            <!-- Malleus -->
+            <line x1="173" y1="125" x2="190" y2="118" stroke="#24476B" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="190" cy="118" r="3.5" fill="#24476B"/>
+            <!-- Incus -->
+            <line x1="190" y1="118" x2="208" y2="124" stroke="#24476B" stroke-width="3" stroke-linecap="round"/>
+            <!-- Stapes into Oval Window -->
+            <polygon points="208,122 222,118 222,130" fill="#24476B" opacity="0.85"/>
+            <!-- Middle Ear Cavity Boundary -->
+            <path d="M 165 105 Q 200 95 230 105 L 230 160 Q 195 170 165 160 Z" fill="none" stroke="#9bb7cf" stroke-dasharray="3,3" stroke-width="1.5"/>
+            <!-- Eustachian Tube -->
+            <path d="M 195 165 L 225 210" stroke="#24476B" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="170" y="88" fill="#24476B" font-size="12" font-weight="700">2. Middle Ear</text>
+            <text x="170" y="100" fill="#596B7B" font-size="10">Eardrum &amp; Ossicles</text>
+            <text x="220" y="222" fill="#596B7B" font-size="9">Eustachian Tube</text>
+          </g>
+
+          <!-- Inner Ear Region (Orange / Amber highlight) -->
+          <g class="anatomy-interactive-part" data-target="inner" style="cursor: pointer;">
+            <!-- Semicircular Canals (Balance System) -->
+            <path d="M 235 110 C 235 80 265 80 265 105 C 265 90 285 90 285 115" fill="none" stroke="#E67E22" stroke-width="3" stroke-linecap="round"/>
+            <!-- Cochlea (Snail shell shape) -->
+            <path d="M 230 124 C 240 120 265 125 265 140 C 265 155 245 160 235 145 C 230 135 245 133 250 140" fill="none" stroke="#E67E22" stroke-width="4" stroke-linecap="round"/>
+            <!-- Auditory Nerve to Brain -->
+            <path d="M 265 140 Q 320 135 365 140" stroke="#D35400" stroke-width="4" stroke-linecap="round"/>
+            <line x1="320" y1="130" x2="365" y2="125" stroke="#D35400" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="320" y1="145" x2="365" y2="155" stroke="#D35400" stroke-width="2.5" stroke-linecap="round"/>
+            <text x="275" y="65" fill="#E67E22" font-size="12" font-weight="700">3. Inner Ear</text>
+            <text x="275" y="77" fill="#596B7B" font-size="10">Cochlea &amp; Balance</text>
+            <text x="320" y="172" fill="#D35400" font-size="10" font-weight="600">Auditory Nerve</text>
+          </g>
+
+          <!-- Soundwave indicator -->
+          <path d="M 10 95 Q 18 115 10 135" stroke="#20A39E" stroke-width="2" fill="none"/>
+          <path d="M 18 85 Q 28 115 18 145" stroke="#20A39E" stroke-width="2.5" fill="none"/>
+        </svg>
+      </div>
+
+      <!-- Outer Ear Card -->
+      <article class="anatomy-part-card outer">
+        <h4>1. The Outer Ear (Pinna &amp; Ear Canal)</h4>
+        <p class="card-summary">Acts as a natural acoustic funnel. The visible cartilage (pinna) collects sound waves from the environment and directs them down the ear canal toward the delicate tympanic membrane (eardrum). It also produces protective cerumen (earwax) to lubricate and repel debris.</p>
+      </article>
+
+      <!-- Middle Ear Card -->
+      <article class="anatomy-part-card middle">
+        <h4>2. The Middle Ear (Tympanic Membrane &amp; Ossicles)</h4>
+        <p class="card-summary">An air-filled chamber containing the three smallest bones in the human body: the malleus (hammer), incus (anvil), and stapes (stirrup). When incoming sound waves hit the eardrum, these ossicles amplify mechanical vibrations and transfer them to the inner ear. The Eustachian tube equalizes air pressure between your middle ear and the back of your throat.</p>
+      </article>
+
+      <!-- Inner Ear Card -->
+      <article class="anatomy-part-card inner">
+        <h4>3. The Inner Ear (Cochlea, Hair Cells &amp; Balance)</h4>
+        <p class="card-summary">Contains the fluid-filled, snail-shaped cochlea and the vestibular balance canals. Inside the cochlea, thousands of microscopic sensory hair cells (stereocilia) convert mechanical fluid vibrations into electrical impulses. The auditory nerve then transmits these electrical signals directly to the brainstem and auditory cortex for speech recognition.</p>
+      </article>
+
+      <!-- How Sound Travels Process Flow -->
+      <article class="info-card">
+        <h4 class="card-title">How Sound Travels Through the Ear</h4>
+        <div style="font-size: 12.5px; line-height: 1.6; color: #3b4956;">
+          <ol style="padding-left: 18px;">
+            <li><strong>Acoustic Wave:</strong> Sound ripples travel through air and are collected by the outer ear.</li>
+            <li><strong>Mechanical Vibration:</strong> Waves strike the eardrum, causing the middle ear ossicles to vibrate and amplify force.</li>
+            <li><strong>Hydraulic Wave:</strong> The stapes taps the oval window, generating fluid waves within the cochlea.</li>
+            <li><strong>Electrical Impulse:</strong> Hair cells bend and trigger neurochemical signals in the auditory nerve.</li>
+            <li><strong>Brain Interpretation:</strong> The brain translates these signals into recognizable sounds, language, and music.</li>
+          </ol>
+        </div>
+      </article>
+    </section>
+
+    <!-- 2. COMMON CONCERNS TAB (SEARCHABLE) -->
+    <section id="concerns-tab" class="tab-panel" role="tabpanel" aria-labelledby="tab-concerns">
+      <div class="search-container">
+        <div class="search-input-wrap">
+          <input type="text" id="concern-search-input" class="search-input" placeholder="Search concerns, symptoms (e.g. wax, pain, tinnitus)..." aria-label="Search ear concerns and symptoms">
+          <button id="search-clear-btn" class="search-clear-btn" title="Clear search" type="button">&times;</button>
+        </div>
+      </div>
+
+      <div id="search-no-results" class="no-results" style="display: none;">
+        No educational articles match your search. Try searching for "wax", "infection", "pressure", or "tinnitus".
+      </div>
+
+      <div id="concerns-list">
+        <!-- 1. Earwax Buildup -->
+        <article class="info-card" id="card-wax">
+          <div class="card-title">
+            <span>Earwax Buildup</span>
+            <span class="card-badge">Outer Ear</span>
+          </div>
+          <p class="card-summary">Earwax (cerumen) protects the ear canal against bacteria and dust, but excessive accumulation can form a dense blockage causing muffled hearing and fullness.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Gradual decrease in hearing or feeling like your ear is plugged</li>
+              <li>Mild ear discomfort or sensation of fullness</li>
+              <li>Ringing or buzzing noise (tinnitus)</li>
+              <li>Occasional itchiness inside the canal</li>
+            </ul>
+
+            <div class="detail-subheading">Common Causes</div>
+            <ul class="detail-list">
+              <li>Using cotton swabs, hairpins, or napkins that compress wax against the eardrum</li>
+              <li>Frequent use of in-ear earbuds, hearing aids, or earplugs</li>
+              <li>Naturally dry wax consistency or narrow ear canals</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> If wax does not clear with gentle pharmacy softening drops, or if you feel pain or discharge. Never poke or scrape instruments into the canal.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/earwax-build-up/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Earwax Guidance &UpperRightArrow;</a>
+              <a href="https://medlineplus.gov/ency/article/000979.htm" class="ref-link-pill" target="_blank" rel="noopener">MedlinePlus: Earwax Impaction &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Earache -->
+        <article class="info-card" id="card-earache">
+          <div class="card-title">
+            <span>Earache (Ear Pain)</span>
+            <span class="card-badge">Middle / Outer</span>
+          </div>
+          <p class="card-summary">Ear pain can stem directly from infections or pressure in the ear canal, or be referred pain from dental issues, jaw joints, or throat infections.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Dull, sharp, or throbbing pain in or around the ear</li>
+              <li>Discomfort when chewing, yawning, or pressing the outer ear</li>
+              <li>Temporary muffled hearing or warm sensation</li>
+              <li>Accompanying sore throat, toothache, or congestion</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>Middle ear infection (otitis media) or swimmer's ear (otitis externa)</li>
+              <li>Temporomandibular joint (TMJ) stiffness or teeth grinding</li>
+              <li>Pressure changes (barotrauma) during flights</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> See a doctor promptly if earache is severe, lasts more than 3 days, or is accompanied by high fever, vomiting, or fluid drainage.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/earache/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Earache Advice &UpperRightArrow;</a>
+              <a href="https://medlineplus.gov/ency/article/003046.htm" class="ref-link-pill" target="_blank" rel="noopener">MedlinePlus: Earache &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Ear Infections -->
+        <article class="info-card" id="card-infections">
+          <div class="card-title">
+            <span>Ear Infections (Otitis)</span>
+            <span class="card-badge">Clinical Concern</span>
+          </div>
+          <p class="card-summary">Infections occur in the external canal (otitis externa) or in the air space behind the eardrum (otitis media), often following colds or water exposure.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Throbbing earache, redness, or canal swelling</li>
+              <li>Fluid or pus discharge draining from the ear canal</li>
+              <li>Itchiness, heat, and pain when moving the earlobe</li>
+              <li>Muffled sound perception and fever</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>Moisture trapped in the canal allowing bacterial or fungal growth</li>
+              <li>Upper respiratory virus spreading via the Eustachian tube</li>
+              <li>Canal skin abrasion from cotton tips, keys, or fingernails</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> Always have persistent ear drainage, severe pain, or symptoms in infants/children evaluated by a healthcare professional.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/ear-infections/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Ear Infections &UpperRightArrow;</a>
+              <a href="https://www.cdc.gov/antibiotic-use/ear-infection.html" class="ref-link-pill" target="_blank" rel="noopener">CDC: Middle Ear Infections &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Tinnitus -->
+        <article class="info-card" id="card-tinnitus">
+          <div class="card-title">
+            <span>Tinnitus (Ringing or Buzzing)</span>
+            <span class="card-badge">Auditory System</span>
+          </div>
+          <p class="card-summary">Perceiving sound without an external physical acoustic source. Frequently described as high-pitched ringing, clicking, roaring, or hissing in one or both ears.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Continuous or intermittent buzzing, tone, whistling, or chirping</li>
+              <li>Increased prominence at night or in quiet rooms</li>
+              <li>Difficulty concentrating or sleeping</li>
+              <li>Pulsing sensation synchronised with heartbeat (pulsatile tinnitus)</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>Inner ear sensory cell damage from loud noise or age-related decline</li>
+              <li>Earwax blockage or middle ear fluid</li>
+              <li>Ototoxic medications (e.g., certain antibiotics or high-dose aspirin)</li>
+              <li>Blood pressure variations or neck/jaw muscle tension</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> Consult an audiologist/ENT doctor if tinnitus is constant, starts suddenly in one ear, or pulsates with your heartbeat.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/tinnitus/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Tinnitus Overview &UpperRightArrow;</a>
+              <a href="https://www.nidcd.nih.gov/health/tinnitus" class="ref-link-pill" target="_blank" rel="noopener">NIDCD: Tinnitus Information &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Hearing Difficulties -->
+        <article class="info-card" id="card-difficulties">
+          <div class="card-title">
+            <span>Hearing Difficulties &amp; Gradual Loss</span>
+            <span class="card-badge">Sensory</span>
+          </div>
+          <p class="card-summary">Gradual loss of clarity in hearing speech and high frequencies often develops unobtrusively over months or years.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Struggling to follow speech in background noise (restaurants, gatherings)</li>
+              <li>Asking family and colleagues to repeat words frequently</li>
+              <li>Need to raise TV or audio device volume higher than normal</li>
+              <li>Feeling listening fatigue or tension after social gatherings</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>Natural aging process affecting inner ear hair cells (presbycusis)</li>
+              <li>Lifetime cumulative occupational and recreational noise</li>
+              <li>Family history, cardiovascular health, or diabetes</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> Schedule an audiometry hearing test. If hearing drops <em>suddenly</em> over hours or days, seek urgent emergency medical attention immediately.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/hearing-loss/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Hearing Loss Guidance &UpperRightArrow;</a>
+              <a href="https://www.nidcd.nih.gov/health/age-related-hearing-loss" class="ref-link-pill" target="_blank" rel="noopener">NIDCD: Age-Related Hearing Loss &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Noise-Related Damage -->
+        <article class="info-card" id="card-noise">
+          <div class="card-title">
+            <span>Noise-Induced Hearing Damage (NIHL)</span>
+            <span class="card-badge">Preventable</span>
+          </div>
+          <p class="card-summary">Harm to the microscopic sensory hair cells in the cochlea triggered by loud music, industrial machinery, power tools, or explosive sounds.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Muffled sound or 'cotton wool' sensation right after concerts or clubs</li>
+              <li>Temporary threshold shift (temporary hearing dampening)</li>
+              <li>Ringing or buzzing in ears after exposure to loud events</li>
+              <li>Progressive permanent reduction in clarity of consonant sounds</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>High-volume listening through headphones/earphones (&gt;85 dB)</li>
+              <li>Live concerts, clubs, sports arenas, motor racing</li>
+              <li>Occupational noise (construction, manufacturing, landscaping)</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> If dullness or ringing continues beyond 48 hours after loud noise exposure, arrange an audiological evaluation.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nidcd.nih.gov/health/noise-induced-hearing-loss" class="ref-link-pill" target="_blank" rel="noopener">NIDCD: Noise Damage Overview &UpperRightArrow;</a>
+              <a href="https://www.cdc.gov/nceh/hearing_loss/default.html" class="ref-link-pill" target="_blank" rel="noopener">CDC: Hearing Loss Prevention &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Ear Pressure & Blocked Ear -->
+        <article class="info-card" id="card-pressure">
+          <div class="card-title">
+            <span>Ear Pressure &amp; Blocked Sensation</span>
+            <span class="card-badge">Middle Ear / ETD</span>
+          </div>
+          <p class="card-summary">Sensation of clogged ears or unequal pressure caused by Eustachian tube dysfunction, congestion, or rapid barometric elevation changes.</p>
+          <button class="expand-toggle" type="button" aria-expanded="false">Show Details &amp; Symptoms ▾</button>
+          <div class="card-details">
+            <div class="detail-subheading">Common Associated Symptoms</div>
+            <ul class="detail-list">
+              <li>Feeling of pressure or 'fullness' like having water trapped inside</li>
+              <li>Clicking, crackling, or popping sensations when swallowing</li>
+              <li>Temporary hearing attenuation</li>
+              <li>Ear discomfort during airplane descent or mountain travel</li>
+            </ul>
+
+            <div class="detail-subheading">General Causes</div>
+            <ul class="detail-list">
+              <li>Eustachian tube congestion from colds, sinus infection, or hay fever</li>
+              <li>Barotrauma from flight altitude changes or diving</li>
+              <li>Fluid buildup behind intact eardrum ('glue ear')</li>
+            </ul>
+
+            <div class="help-notice">
+              <strong>When to seek advice:</strong> If ear pressure persists longer than 1 to 2 weeks, or causes sharp shooting pain, dizziness, or fluid leakage.
+            </div>
+
+            <div class="ref-links">
+              <a href="https://www.nhs.uk/conditions/eustachian-tube-dysfunction/" class="ref-link-pill" target="_blank" rel="noopener">NHS: Eustachian Tube Dysfunction &UpperRightArrow;</a>
+              <a href="https://medlineplus.gov/ency/article/001064.htm" class="ref-link-pill" target="_blank" rel="noopener">MedlinePlus: Ear Barotrauma &UpperRightArrow;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. HEARING PROTECTION TAB -->
+    <section id="protection-tab" class="tab-panel" role="tabpanel" aria-labelledby="tab-protection">
+      <div class="tip-grid">
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">🎧</div>
+          <div>
+            <div class="tip-title">Adopt the 60/60 Headphone Rule</div>
+            <div class="tip-desc">Listen to personal audio at no higher than <strong>60% of the maximum volume</strong> for no more than <strong>60 minutes at a time</strong>. Take 10-minute quiet breaks to give inner ear hair cells time to recover.</div>
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">🚫</div>
+          <div>
+            <div class="tip-title">Never Insert Cotton Buds or Objects</div>
+            <div class="tip-desc">The ear canal is self-cleaning. Inserting cotton swabs, hairpins, or matchsticks pushes earwax deeper, compacts it against the eardrum, and risks puncturing the tympanic membrane or scratching sensitive canal skin.</div>
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">🛡️</div>
+          <div>
+            <div class="tip-title">Wear Hearing Protection in Noise</div>
+            <div class="tip-desc">Use high-fidelity musician earplugs at concerts and music festivals, and wear certified earmuffs or foam earplugs when operating power tools, lawnmowers, or in loud industrial environments.</div>
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">⏸️</div>
+          <div>
+            <div class="tip-title">Schedule Sound Recovery Breaks</div>
+            <div class="tip-desc">After exposure to loud venues or extended headset gaming sessions, step outside or spend 15–30 minutes in a quiet environment. This reduces metabolic exhaustion of cochlear stereocilia.</div>
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">🏊</div>
+          <div>
+            <div class="tip-title">Keep Ears Dry After Swimming</div>
+            <div class="tip-desc">Gently dry the outer ear with a clean towel and tilt your head to each side to help water drain naturally. Trapped moisture can soften skin and foster bacterial otitis externa ('swimmer's ear').</div>
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-icon-box" aria-hidden="true">🔇</div>
+          <div>
+            <div class="tip-title">Use Noise-Cancelling Headphones</div>
+            <div class="tip-desc">Active noise-cancelling (ANC) headphones reduce background engine or transit rumble, enabling you to listen comfortably at lower, safer volume levels without cranking up sound to overpower background noise.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHEN TO SEEK MEDICAL HELP (RED FLAGS & CLINICAL SIGNS) -->
+    <section id="urgent-tab" class="tab-panel" role="tabpanel" aria-labelledby="tab-urgent">
+      <div class="emergency-callout">
+        <div class="emergency-header">
+          <span aria-hidden="true">🚨</span>
+          <h3>Critical Medical Warning Signs</h3>
+        </div>
+        <p class="emergency-desc">
+          Certain ear and auditory symptoms indicate conditions requiring <strong>urgent same-day clinical assessment</strong> or emergency department evaluation.
+        </p>
+
+        <ul class="emergency-checklist">
+          <li><strong>Sudden Hearing Loss:</strong> A rapid drop in hearing in one or both ears occurring instantly, overnight, or over a few days (often idiopathic Sudden Sensorineural Hearing Loss - SSNHL). Early intervention within 48–72 hours is crucial for treatment effectiveness.</li>
+          <li><strong>Discharge of Blood or Foul-Smelling Pus:</strong> Fluid draining from the ear canal following head trauma, acute infection, or suspected eardrum perforation.</li>
+          <li><strong>Severe, Unbearable Ear Pain:</strong> Intense pain not relieved by standard analgesics, especially if swelling spreads behind the ear over the mastoid bone.</li>
+          <li><strong>Facial Droop or Weakness:</strong> Inability to close an eye, smile evenly, or move facial muscles on the affected ear side (possible facial nerve involvement).</li>
+          <li><strong>Sudden Severe Vertigo or Dizziness:</strong> Debilitating spinning sensations, loss of balance, or vomiting accompanied by hearing changes.</li>
+          <li><strong>Direct Head or Ear Injury:</strong> Trauma from sharp objects inserted into the ear, loud explosive blast waves, or a hard blow to the side of the head.</li>
+          <li><strong>Neurological Warning Symptoms:</strong> Confusion, high fever with stiff neck, severe headache, or double vision alongside ear symptoms.</li>
+        </ul>
+
+        <div class="emergency-action-advice">
+          <strong>Recommended Action:</strong> Do not wait or rely on self-care drops if any of the above signs occur. Present promptly to an Emergency Department (A&amp;E), Urgent Care Centre, or same-day ENT clinic.
+        </div>
+      </div>
+
+      <article class="info-card">
+        <h4 class="card-title">When to Arrange a Routine GP / Audiology Appointment</h4>
+        <div style="font-size: 12.5px; color: #3b4956; line-height: 1.5;">
+          <p style="margin-bottom: 6px;">For less severe symptoms, arrange a non-urgent appointment with your general practitioner or an audiologist:</p>
+          <ul style="padding-left: 18px;">
+            <li>Mild, gradual hearing reduction noticed over several months or years</li>
+            <li>Persistent mild tinnitus that has been stable for weeks</li>
+            <li>Gradual wax buildup causing slight blockage without sharp pain</li>
+            <li>Recurrent itchiness or dry flaking inside the outer canal</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. QUICK REFERENCE Q&A -->
+    <section id="faq-tab" class="tab-panel" role="tabpanel" aria-labelledby="tab-faq">
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>What is tinnitus?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            Tinnitus is hearing sounds that come from inside your body rather than an outside source. Often described as ringing, whistling, humming, buzzing, or ticking, it is very common and frequently linked to noise exposure, earwax buildup, or natural aging of the auditory system.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>Can loud music damage hearing permanently?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            Yes. Sounds louder than 85 decibels (such as concerts, nightclubs, or personal audio devices at high volumes) can permanently damage the microscopic sensory hair cells in the cochlea. In humans, once these hair cells are destroyed, they do not regenerate or grow back.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>Why might an ear feel blocked?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            The most common causes include accumulated earwax, Eustachian tube dysfunction following a common cold or sinus allergy, fluid trapped behind the eardrum, or rapid barometric pressure changes during flying or scuba diving.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>When should earwax be assessed by a professional?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            Have your earwax professionally assessed if it is causing pain, significant hearing reduction, ringing, or fullness, or if gentle over-the-counter softening drops have not cleared it after a few days. Never use cotton buds, hairpins, or ear candles, which can cause severe injury.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>How can I protect my hearing daily?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            Follow the 60/60 rule for personal audio (max 60% volume for 60 minutes), wear earplugs in loud social and industrial venues, maintain a safe physical distance from loudspeakers, avoid inserting objects into your ear canals, and take quiet acoustic breaks.
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <button class="faq-question-btn" type="button">
+            <span>Why is sudden hearing loss considered an emergency?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-answer">
+            Sudden Sensorineural Hearing Loss (SSNHL) is a rapid unexplained loss of hearing occurring all at once or over a couple of days. Medical treatment (such as high-dose corticosteroids) is most effective when administered within 48 to 72 hours of symptom onset.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MEDICAL REFERENCES TAB -->
+    <section id="references-tab" class="tab-panel" role="tabpanel" aria-labelledby="tab-references">
+      <div style="font-size: 12px; color: var(--muted-text); margin-bottom: 12px;">
+        All educational guidance in this extension is aligned with established public health literature from internationally recognized health organizations:
+      </div>
+
+      <!-- Ref 1 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Earwax Build-up Guidance</div>
+        <div class="ref-org">National Health Service (NHS UK)</div>
+        <div class="ref-notes">Evidence-based clinical recommendations regarding safe earwax softening drops and professional removal techniques (microsuction &amp; irrigation).</div>
+        <a href="https://www.nhs.uk/conditions/earwax-build-up/" class="ref-link-pill" target="_blank" rel="noopener">Visit NHS Earwax Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 2 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Earache Diagnosis &amp; Red Flags</div>
+        <div class="ref-org">National Health Service (NHS UK)</div>
+        <div class="ref-notes">Differential symptoms between primary ear canal infections, otitis media, and referred temporomandibular joint pain.</div>
+        <a href="https://www.nhs.uk/conditions/earache/" class="ref-link-pill" target="_blank" rel="noopener">Visit NHS Earache Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 3 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Noise-Induced Hearing Loss</div>
+        <div class="ref-org">National Institute on Deafness and Other Communication Disorders (NIDCD)</div>
+        <div class="ref-notes">Comprehensive scientific explanation of sound decibel levels, inner ear stereocilia mechanisms, and prevention strategies.</div>
+        <a href="https://www.nidcd.nih.gov/health/noise-induced-hearing-loss" class="ref-link-pill" target="_blank" rel="noopener">Visit NIDCD NIHL Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 4 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Tinnitus Information &amp; Management</div>
+        <div class="ref-org">National Health Service (NHS UK)</div>
+        <div class="ref-notes">Patient guidance regarding subjective sound perception, sound enrichment therapy, and pulsatile red-flag criteria.</div>
+        <a href="https://www.nhs.uk/conditions/tinnitus/" class="ref-link-pill" target="_blank" rel="noopener">Visit NHS Tinnitus Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 5 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Ear Barotrauma &amp; Eustachian Tube</div>
+        <div class="ref-org">MedlinePlus (U.S. National Library of Medicine)</div>
+        <div class="ref-notes">Overview of middle ear pressure regulation, flight barotrauma prevention, and Eustachian tube function.</div>
+        <a href="https://medlineplus.gov/ency/article/001064.htm" class="ref-link-pill" target="_blank" rel="noopener">Visit MedlinePlus Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 6 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Hearing Loss from Loud Noise</div>
+        <div class="ref-org">Centers for Disease Control and Prevention (CDC)</div>
+        <div class="ref-notes">Public health guidance on environmental decibel exposure, safe listening thresholds, and occupational guidelines.</div>
+        <a href="https://www.cdc.gov/nceh/hearing_loss/default.html" class="ref-link-pill" target="_blank" rel="noopener">Visit CDC Hearing Resource &UpperRightArrow;</a>
+      </div>
+
+      <!-- Ref 7 -->
+      <div class="ref-table-card">
+        <div class="ref-topic">Make Listening Safe Global Initiative</div>
+        <div class="ref-org">World Health Organization (WHO)</div>
+        <div class="ref-notes">Global public health standards on safe listening devices, personal sound systems, and listening hour thresholds.</div>
+        <a href="https://www.who.int/activities/making-listening-safe" class="ref-link-pill" target="_blank" rel="noopener">Visit WHO Safe Listening &UpperRightArrow;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- App Footer -->
+  <footer class="app-footer">
+    <span>Hearing Health Guide v1.0.0</span>
+    <span><a id="open-privacy-btn" href="#privacy">Privacy &amp; Medical Disclaimer</a></span>
+  </footer>
+
+  <!-- Privacy & Medical Disclaimer Modal -->
+  <div id="privacy-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Privacy &amp; Medical Disclaimer</h3>
+        <button id="close-privacy-btn" class="modal-close-btn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Educational Reference Tool Only</strong></p>
+        <p>Hearing Health Guide is an independent educational reference application designed solely to provide general anatomical information and hearing health tips. It is <strong>NOT a diagnostic medical application</strong> and must never replace personal medical evaluation, diagnosis, or treatment by a qualified doctor, ENT surgeon, or audiologist.</p>
+        <p><strong>Emergency Medical Advice</strong></p>
+        <p>If you experience sudden hearing reduction, trauma, intense pain, fluid discharge, or facial weakness, seek immediate emergency medical care.</p>
+        <p><strong>Privacy Commitment</strong></p>
+        <ul>
+          <li>Zero tracking, analytics, or user telemetry</li>
+          <li>Zero collection or transmission of personal health or browsing data</li>
+          <li>100% packaged locally and fully functional offline</li>
+          <li>No external network requests or server storage</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

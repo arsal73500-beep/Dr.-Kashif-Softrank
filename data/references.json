@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ref-1",
+    "topic": "Earwax Build-up",
+    "organization": "National Health Service (NHS UK)",
+    "title": "Earwax build-up guidance",
+    "url": "https://www.nhs.uk/conditions/earwax-build-up/",
+    "notes": "Evidence-based UK guidance on safe earwax softening and professional removal techniques."
+  },
+  {
+    "id": "ref-2",
+    "topic": "Earache & Middle Ear Infections",
+    "organization": "National Health Service (NHS UK)",
+    "title": "Earache overview and home care",
+    "url": "https://www.nhs.uk/conditions/earache/",
+    "notes": "Differential guidance on common earaches and when urgent medical assessment is advised."
+  },
+  {
+    "id": "ref-3",
+    "topic": "Noise-Induced Hearing Loss",
+    "organization": "NIDCD (National Institute on Deafness and Other Communication Disorders)",
+    "title": "Noise-Induced Hearing Loss Fact Sheet",
+    "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+    "notes": "Clinical research overview detailing decibel thresholds, hair cell stereocilia mechanisms, and prevention."
+  },
+  {
+    "id": "ref-4",
+    "topic": "Tinnitus Research & Management",
+    "organization": "National Health Service (NHS UK)",
+    "title": "Tinnitus symptoms and management",
+    "url": "https://www.nhs.uk/conditions/tinnitus/",
+    "notes": "Patient-oriented guidelines on tinnitus coping strategies, sound therapy, and red-flag indications."
+  },
+  {
+    "id": "ref-5",
+    "topic": "Ear Barotrauma & Eustachian Tube",
+    "organization": "MedlinePlus (U.S. National Library of Medicine)",
+    "title": "Ear Barotrauma Encyclopedia Entry",
+    "url": "https://medlineplus.gov/ency/article/001064.htm",
+    "notes": "Medical overview of altitude and pressure regulation issues affecting the middle ear."
+  },
+  {
+    "id": "ref-6",
+    "topic": "Hearing Loss Prevention & Noise",
+    "organization": "CDC (Centers for Disease Control and Prevention)",
+    "title": "What Noises Cause Hearing Loss?",
+    "url": "https://www.cdc.gov/nceh/hearing_loss/what_noises_cause_hearing_loss.html",
+    "notes": "Public health decibel comparison chart and occupational/recreational exposure recommendations."
+  },
+  {
+    "id": "ref-7",
+    "topic": "World Report on Hearing",
+    "organization": "World Health Organization (WHO)",
+    "title": "Make Listening Safe Guidelines",
+    "url": "https://www.who.int/activities/making-listening-safe",
+    "notes": "Global WHO standards for personal audio systems and safe listening times across age brackets."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "Hearing Health Guide",
+  "short_name": "HearingHealth",
+  "description": "Educational guide to ear anatomy, hearing protection, common ear symptoms, and clinical red flags.",
+  "start_url": "../popup.html",
+  "display": "standalone",
+  "background_color": "#EAF4FA",
+  "theme_color": "#24476B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "../icons/icon48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/icon128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}

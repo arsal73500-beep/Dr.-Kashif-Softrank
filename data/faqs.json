@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "question": "What is tinnitus?",
+    "answer": "Tinnitus is the medical term for hearing noises that do not come from an outside source. It is often described as ringing, buzzing, humming, clicking, or whooshing in one or both ears. It is very common, often associated with exposure to loud sound, earwax blockages, or natural aging of the auditory system."
+  },
+  {
+    "id": "faq-2",
+    "question": "Can loud music damage hearing permanently?",
+    "answer": "Yes. Sounds louder than 85 decibels (dB)—such as concerts, lawnmowers, or personal audio devices at top volume—can permanently destroy the delicate hair cells in your inner ear. These sensory hair cells do not regenerate once lost."
+  },
+  {
+    "id": "faq-3",
+    "question": "Why might an ear feel blocked or muffled?",
+    "answer": "Common causes include earwax buildup, a cold or allergy causing Eustachian tube dysfunction, fluid behind the eardrum, or sudden air pressure changes during flights. If a blocked feeling appears suddenly without congestion, seek prompt medical attention."
+  },
+  {
+    "id": "faq-4",
+    "question": "When should earwax be assessed by a professional?",
+    "answer": "Seek a professional evaluation if earwax is causing pain, hearing loss, fullness, discharge, or tinnitus, or if over-the-counter softening drops have not worked after several days. Never use cotton buds, pins, or candles to remove wax."
+  },
+  {
+    "id": "faq-5",
+    "question": "How can I protect my hearing daily?",
+    "answer": "Follow the 60/60 rule for headphones (listen at no more than 60% maximum volume for 60 minutes at a time), wear filtered earplugs at concerts and noisy work environments, never push objects into your ears, and take quiet listening breaks."
+  },
+  {
+    "id": "faq-6",
+    "question": "Is sudden hearing loss an emergency?",
+    "answer": "YES. Sudden sensorineural hearing loss (SSNHL)—a sudden drop in hearing in one or both ears occurring instantly or over a few hours/days—is considered a medical emergency. Early steroid treatment within 48 to 72 hours greatly increases the chance of recovery."
+  }
+]

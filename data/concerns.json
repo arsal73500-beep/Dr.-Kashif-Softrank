@@ -1,0 +1,225 @@
+[
+  {
+    "id": "earwax-buildup",
+    "title": "Earwax Buildup (Cerumen Impaction)",
+    "category": "ear-concerns",
+    "summary": "Earwax is natural and protective, but excess accumulation can cause blockage, discomfort, and temporary reduced hearing.",
+    "symptoms": [
+      "Gradual muffled hearing or feeling like your ear is plugged",
+      "Mild earache or fullness in the ear canal",
+      "Ringing or buzzing sound (tinnitus)",
+      "Itchiness inside the ear canal or slight dizziness"
+    ],
+    "causes": [
+      "Naturally narrow or winding ear canals",
+      "Overproduction of earwax",
+      "Inserting cotton swabs, hairpins, or earplugs that push wax deeper into the canal",
+      "Use of hearing aids or tight-fitting in-ear headphones"
+    ],
+    "when_to_seek_help": "Seek medical review if you experience persistent pain, discharge, sudden hearing reduction, or if home softening drops fail to improve symptoms. Never attempt to manually dig out wax.",
+    "protection_advice": "Do not put anything smaller than your elbow in your ear. Use eardrops formulated for wax softening only if your eardrum is intact, or have it gently cleared via microsuction or irrigation by a healthcare professional.",
+    "references": [
+      {
+        "title": "Earwax build-up",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/earwax-build-up/"
+      },
+      {
+        "title": "Earwax Impaction",
+        "organization": "MedlinePlus (U.S. National Library of Medicine)",
+        "url": "https://medlineplus.gov/ency/article/000979.htm"
+      }
+    ]
+  },
+  {
+    "id": "earache",
+    "title": "Earache (Ear Pain / Otalgia)",
+    "category": "ear-concerns",
+    "summary": "Pain in the ear can originate within the ear itself (primary) or be referred from nearby structures like the jaw joint, teeth, or throat.",
+    "symptoms": [
+      "Sharp, dull, or burning pain inside or behind the ear",
+      "Tenderness when touching the outer ear or moving the jaw",
+      "Fever or feeling generally unwell",
+      "Temporary hearing changes or feeling of fluid fullness"
+    ],
+    "causes": [
+      "Middle ear infections (otitis media) or ear canal infections (otitis externa)",
+      "Temporomandibular joint (TMJ) disorders or dental issues",
+      "Pressure changes (barotrauma) during flights or diving",
+      "Throat infections, tonsillitis, or dental abscesses causing referred pain"
+    ],
+    "when_to_seek_help": "Contact a doctor promptly if earache is severe, lasts more than 3 days, is accompanied by high fever, facial weakness, swelling behind the ear, or discharge of blood or pus.",
+    "protection_advice": "Rest with your head elevated, use warm compresses against the outer ear, and avoid water entering the ear canal until examined.",
+    "references": [
+      {
+        "title": "Earache",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/earache/"
+      },
+      {
+        "title": "Earache - Health Topics",
+        "organization": "MedlinePlus",
+        "url": "https://medlineplus.gov/ency/article/003046.htm"
+      }
+    ]
+  },
+  {
+    "id": "ear-infections",
+    "title": "Ear Infections (Otitis Media & Externa)",
+    "category": "ear-concerns",
+    "summary": "Infections can affect the middle ear space behind the eardrum or the external canal ('swimmer's ear').",
+    "symptoms": [
+      "Throbbing ear pain and tenderness when pulling the earlobe",
+      "Yellow, white, or watery discharge from the ear",
+      "Itching, redness, or swelling of the ear canal",
+      "Muffled hearing and general malaise or mild fever"
+    ],
+    "causes": [
+      "Bacterial or fungal proliferation after moisture retention (swimming or bathing)",
+      "Upper respiratory virus travelling via the Eustachian tube into the middle ear",
+      "Scratches inside the ear canal from fingernails or cotton swabs",
+      "Allergic skin conditions such as eczema affecting the ear"
+    ],
+    "when_to_seek_help": "Seek medical care if discharge persists, if you have diabetes or compromised immunity, if pain is severe, or if you experience dizziness or stiff neck.",
+    "protection_advice": "Dry ears gently after swimming with a clean towel; tilt head to drain water. Avoid scratching the ear canal or swimming in unmonitored waters.",
+    "references": [
+      {
+        "title": "Ear infections",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/ear-infections/"
+      },
+      {
+        "title": "Ear Infection (Otitis Media)",
+        "organization": "CDC (Centers for Disease Control and Prevention)",
+        "url": "https://www.cdc.gov/antibiotic-use/ear-infection.html"
+      }
+    ]
+  },
+  {
+    "id": "tinnitus",
+    "title": "Tinnitus (Ringing or Buzzing Sounds)",
+    "category": "ear-concerns",
+    "summary": "The perception of internal sounds (ringing, whistling, humming, buzzing) in one or both ears with no external acoustic source.",
+    "symptoms": [
+      "Ringing, roaring, clicking, whistling, or hissing sounds",
+      "Sounds that are more noticeable in quiet environments or at night",
+      "Pulsatile rhythm matching your heartbeat (pulsatile tinnitus)",
+      "Associated sensitivity to normal everyday sounds (hyperacusis)"
+    ],
+    "causes": [
+      "Cochlear hair cell damage from loud noise exposure",
+      "Age-related hearing changes (presbycusis)",
+      "Earwax buildup or middle ear congestion",
+      "Certain medications (ototoxicity), blood pressure variations, or neck/jaw tension"
+    ],
+    "when_to_seek_help": "Seek urgent medical review if tinnitus starts suddenly in one ear, pulsates with your pulse, or is accompanied by dizziness or rapid hearing deterioration.",
+    "protection_advice": "Protect ears from excessive volumes, use soothing ambient sounds or white noise for sleep, manage stress, and limit high headphone volume levels.",
+    "references": [
+      {
+        "title": "Tinnitus",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/tinnitus/"
+      },
+      {
+        "title": "Tinnitus Information Page",
+        "organization": "NIDCD (National Institute on Deafness and Other Communication Disorders)",
+        "url": "https://www.nidcd.nih.gov/health/tinnitus"
+      }
+    ]
+  },
+  {
+    "id": "hearing-difficulties",
+    "title": "Hearing Difficulties & Gradual Loss",
+    "category": "ear-concerns",
+    "summary": "Struggling to follow speech or hear clearly in social or noisy settings can develop gradually over months and years.",
+    "symptoms": [
+      "Frequently asking people to repeat themselves or speak up",
+      "Finding speech sounds muffled, particularly women's or children's voices",
+      "Turning up TV or radio volume higher than others prefer",
+      "Feeling exhausted or strained after group conversations"
+    ],
+    "causes": [
+      "Natural aging of sensory hair cells and auditory nerves (presbycusis)",
+      "Cumulative exposure to occupational or recreational noise",
+      "Genetic predispositions or chronic health conditions (e.g., cardiovascular health)",
+      "Otitis media with effusion ('glue ear') or otosclerosis"
+    ],
+    "when_to_seek_help": "Arrange a formal hearing assessment with an audiologist or ENT specialist. Note: Sudden loss over a few hours or days is a medical emergency requiring same-day care.",
+    "protection_advice": "Get a baseline audiogram, adopt proactive noise protection, and explore modern hearing aid technology without delay if loss is identified.",
+    "references": [
+      {
+        "title": "Hearing loss",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/hearing-loss/"
+      },
+      {
+        "title": "Age-Related Hearing Loss (Presbycusis)",
+        "organization": "NIDCD",
+        "url": "https://www.nidcd.nih.gov/health/age-related-hearing-loss"
+      }
+    ]
+  },
+  {
+    "id": "noise-damage",
+    "title": "Noise-Related Hearing Damage (NIHL)",
+    "category": "ear-concerns",
+    "summary": "Noise-Induced Hearing Loss (NIHL) occurs when high sound energy damages the delicate microscopic sensory hair cells of the cochlea.",
+    "symptoms": [
+      "Muffled hearing or a 'cotton wool' feeling immediately after loud concerts or events",
+      "Temporary or permanent ringing (tinnitus) following noise exposure",
+      "Difficulty separating speech from background chatter",
+      "Progressive loss of high-frequency perception (e.g., 's', 'f', 'th' consonant sounds)"
+    ],
+    "causes": [
+      "Recreational noise: music concerts, nightclubs, motor racing, gaming headsets",
+      "Occupational noise: power tools, construction machinery, industrial factory floors",
+      "Sudden intense impulse noise: fireworks, explosions, or firearm discharges"
+    ],
+    "when_to_seek_help": "If temporary threshold shift or ringing persists longer than 48 hours after an event, or if exposure was accompanied by sudden intense pain or total silence.",
+    "protection_advice": "Wear high-fidelity filtered earplugs or industrial earmuffs. Keep headphone volume at or below 60% and observe the 60/60 rule (60 minutes maximum at 60% volume).",
+    "references": [
+      {
+        "title": "Noise-Induced Hearing Loss",
+        "organization": "NIDCD",
+        "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+      },
+      {
+        "title": "Preventing Hearing Loss from Loud Noise",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/nceh/hearing_loss/default.html"
+      }
+    ]
+  },
+  {
+    "id": "ear-pressure",
+    "title": "Ear Pressure & Blocked-Ear Sensations",
+    "category": "ear-concerns",
+    "summary": "A sensation of fullness, clogging, or uneven pressure due to Eustachian tube dysfunction or barometric shifts.",
+    "symptoms": [
+      "Feeling of ear fullness, like being underwater or trapped air",
+      "Popping, cracking, or clicking sounds when swallowing or yawning",
+      "Mild discomfort or transient hearing attenuation",
+      "Difficulty equalizing pressure when flying or scuba diving"
+    ],
+    "causes": [
+      "Eustachian tube dysfunction caused by colds, sinusitis, or allergies",
+      "Rapid elevation changes (airplane ascent/descent, mountain driving)",
+      "Fluid accumulation behind the tympanic membrane (otitis media with effusion)",
+      "Temporomandibular joint tension"
+    ],
+    "when_to_seek_help": "Seek medical assessment if pain is sharp, if hearing suddenly fails to return, or if there is fluid drainage or dizziness.",
+    "protection_advice": "Swallow, yawn, or chew gum during flight descents. Try gentle pressure equalization (modified Valsalva maneuver without straining). Avoid flying when congested.",
+    "references": [
+      {
+        "title": "Eustachian tube dysfunction",
+        "organization": "National Health Service (NHS UK)",
+        "url": "https://www.nhs.uk/conditions/eustachian-tube-dysfunction/"
+      },
+      {
+        "title": "Ear Barotrauma",
+        "organization": "MedlinePlus",
+        "url": "https://medlineplus.gov/ency/article/001064.htm"
+      }
+    ]
+  }
+]
